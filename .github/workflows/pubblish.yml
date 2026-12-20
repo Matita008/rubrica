@@ -39,9 +39,9 @@ jobs:
       - name: Build installer and JARs
         run: |
           if [ "${{ steps.cache-jre.outputs.cache-hit }}" = "true" ]; then
-            ./gradlew.bat buildInstaller buildPortable -x buildJre
+            ./gradlew buildInstaller buildPortable -x buildJre
           else
-            ./gradlew.bat buildInstaller buildPortable
+            ./gradlew buildInstaller buildPortable
           fi
 
       - name: Package portable archive
