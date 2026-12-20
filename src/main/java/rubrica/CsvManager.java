@@ -35,6 +35,7 @@ public class CsvManager {
 
         return Path.of("").toAbsolutePath();
     }
+
     public static void load() {
         try {
             var res = CSVParser.parse(Files.newBufferedReader(CSV_FILE, StandardCharsets.UTF_8), format);
@@ -144,5 +145,6 @@ public class CsvManager {
         updateTh.start();
 
         Runtime.getRuntime().addShutdownHook(new Thread(CsvManager::save, "update-flusher"));
+        System.out.println("CSV path: " + CsvManager.CSV_FILE.toAbsolutePath());
     }
 }

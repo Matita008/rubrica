@@ -78,6 +78,7 @@ tasks.register<Exec>("buildInstaller") {
         "--java-options", "-XX:+UseCompactObjectHeaders",
         "--main-jar", tasks.jar.get().archiveFileName.get(),
         "--win-upgrade-uuid", "b4be0b11-9360-4786-b963-16fdffb175e1",
+        "--win-console",
         "--win-dir-chooser", "--win-menu", "--win-shortcut", "--win-shortcut-prompt", "--win-per-user-install"
     )
 }
@@ -103,6 +104,7 @@ tasks.register<Exec>("buildPortable") {
         "--runtime-image", jreDir.get().asFile.absolutePath,
         "--input", jarDir.get().asFile.absolutePath,
         "--java-options", "-XX:+UseCompactObjectHeaders",
+        "--win-console",
         "--main-jar", tasks.jar.get().archiveFileName.get()
     )
 }
