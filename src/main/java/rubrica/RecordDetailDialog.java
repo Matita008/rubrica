@@ -36,7 +36,7 @@ public class RecordDetailDialog extends JDialog {
         // 7-column base fields
         JPanel baseGrid = new JPanel(new GridLayout(0, 2, 8, 6));
         aziendaField = addLabeledField(baseGrid, "Azienda", r.azienda());
-        indirizzoField = addLabeledField(baseGrid, "indirizzo", r.indirizzo());
+        indirizzoField = addLabeledField(baseGrid, "Indirizzo", r.indirizzo());
         paeseField = addLabeledField(baseGrid, "Paese", r.paese());
         provinciaField = addLabeledField(baseGrid, "Provincia", r.provincia());
         nazioneField = addLabeledField(baseGrid, "Nazione", r.nazione());
