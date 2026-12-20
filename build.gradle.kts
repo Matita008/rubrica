@@ -77,6 +77,7 @@ tasks.register<Exec>("buildInstaller") {
         "--input", jarDir.get().asFile.absolutePath,
         "--java-options", "-XX:+UseCompactObjectHeaders",
         "--main-jar", tasks.jar.get().archiveFileName.get(),
+        "--win-upgrade-uuid", "b4be0b11-9360-4786-b963-16fdffb175e1",
         "--win-dir-chooser", "--win-menu", "--win-shortcut", "--win-shortcut-prompt", "--win-per-user-install"
     )
 }
