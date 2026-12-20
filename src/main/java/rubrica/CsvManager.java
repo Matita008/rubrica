@@ -39,25 +39,23 @@ public class CsvManager {
         try {
             var res = CSVParser.parse(Files.newBufferedReader(CSV_FILE, StandardCharsets.UTF_8), format);
             List<ContactRecord> toAdd = new LinkedList<>();
-            res.forEach(e -> {
-                toAdd.add(new ContactRecord(
-                        e.get("azienda"),
-                        e.get("indirizzo"),
-                        e.get("paese"),
-                        e.get("provincia"),
-                        e.get("nazione"),
-                        e.get("prefisso"),
-                        e.get("telefono"),
-                        e.get("direttore"),
-                        e.get("telefonoDirettore"),
-                        e.get("riferimento"),
-                        e.get("telefonoRiferimento"),
-                        e.get("richiesta"),
-                        e.get("materialeAcquistato"),
-                        e.get("ultimoAcquisto"),
-                        e.get("note")
-                ));
-            });
+            res.forEach(e -> toAdd.add(new ContactRecord(
+                    e.get("azienda"),
+                    e.get("indirizzo"),
+                    e.get("paese"),
+                    e.get("provincia"),
+                    e.get("nazione"),
+                    e.get("prefisso"),
+                    e.get("telefono"),
+                    e.get("direttore"),
+                    e.get("telefonoDirettore"),
+                    e.get("riferimento"),
+                    e.get("telefonoRiferimento"),
+                    e.get("richiesta"),
+                    e.get("materialeAcquistato"),
+                    e.get("ultimoAcquisto"),
+                    e.get("note")
+            )));
 
             data.addAll(toAdd);
 
