@@ -1,0 +1,8 @@
+#editor files
+/.idea/
+/.vscode/
+#build artifacts
+/build/
+/.gradle/
+# for local testing
+/data.csv
