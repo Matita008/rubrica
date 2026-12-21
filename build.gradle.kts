@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "com.github.matita008"
-version = "1.0.0"
+version = providers.gradleProperty("appVersion").get()
 
 val appName = "Rubrica"
 
