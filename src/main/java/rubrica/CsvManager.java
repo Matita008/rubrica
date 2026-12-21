@@ -145,6 +145,5 @@ public class CsvManager {
         updateTh.start();
 
         Runtime.getRuntime().addShutdownHook(new Thread(CsvManager::save, "update-flusher"));
-        System.out.println("CSV path: " + CsvManager.CSV_FILE.toAbsolutePath());
     }
 }
